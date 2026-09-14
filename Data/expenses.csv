@@ -1,0 +1,18 @@
+expense_id,date,description,amount_inr,category,payment_method
+EXP001,2026-06-02,BigBasket groceries,1280,Groceries,UPI
+EXP002,2026-06-02,Electricity bill,1640,Utilities,UPI
+EXP003,2026-06-03,Metro card recharge,300,Transport,UPI
+EXP004,2026-06-04,Swiggy dinner order,390,Food,UPI
+EXP005,2026-06-07,Internet broadband bill,699,Utilities,UPI
+EXP006,2026-06-10,Doctor consultation,500,Healthcare,UPI
+EXP007,2026-06-14,Apartment maintenance,2200,Housing,UPI
+EXP008,2026-06-20,Amazon household supplies,780,Household,Card
+EXP009,2026-07-02,Dmart monthly shopping,2450,Groceries,Card
+EXP010,2026-07-05,Mobile recharge,299,Utilities,UPI
+EXP011,2026-07-07,Zomato lunch,280,Food,UPI
+EXP012,2026-07-11,Petrol fill,1200,Transport,Card
+EXP013,2026-07-15,Health insurance premium,2100,Insurance,UPI
+EXP014,2026-08-01,BigBasket monthly groceries,2100,Groceries,UPI
+EXP015,2026-08-03,Electricity bill,1685,Utilities,UPI
+EXP016,2026-08-05,Online AI course,999,Education,Card
+EXP017,2026-09-08,Household expenses,60000.0,Household,Cash

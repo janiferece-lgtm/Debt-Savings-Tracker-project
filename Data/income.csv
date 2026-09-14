@@ -1,0 +1,9 @@
+income_id,date,source,amount_inr,recurring
+INC001,2026-06-01,Freelance tutoring,6500,Yes
+INC002,2026-06-05,Home business sales,4200,No
+INC003,2026-06-15,Family contribution,18000,Yes
+INC004,2026-07-01,Freelance tutoring,7000,Yes
+INC005,2026-07-15,Family contribution,18000,Yes
+INC006,2026-08-01,Freelance tutoring,7500,Yes
+INC007,2026-08-15,Family contribution,18000,Yes
+INC008,2026-09-08,Company,50000.0,No

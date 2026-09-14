@@ -1,0 +1,4 @@
+debt_id,debt_name,debt_type,original_amount_inr,current_balance_inr,annual_interest_rate,min_monthly_payment_inr,due_day,status
+DEBT001,Personal loan,Personal Loan,120000,87500,14.5,5000,5,Active
+DEBT002,Credit card,Credit Card,30000,18400,36.0,2000,12,Active
+DEBT003,Consumer durable loan,Consumer Loan,25000,9600,18.0,900,20,Active
