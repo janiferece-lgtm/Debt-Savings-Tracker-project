@@ -14,32 +14,33 @@ The goal of this project is to help users make informed financial decisions,
 use their available money effectively, and develop better saving and 
 debt-management habits.
 
-**DEBT-FIRST PLAN**
+# DEBT-FIRST PLAN
 
  Users can choose a Debt-First Plan when their priority is to reduce outstanding debt.
  The application provides a suggested allocation for the available remaining cash, including:
  
-# Extra Debt Payment
+**Extra Debt Payment**
 
 An amount that can be allocated toward additional debt repayment to help reduce the outstanding balance.
 
-# Emergency Savings
+**Emergency Savings**
+
 A recommended amout to keep aside for unexpected expenses and financial emergencies.
 
-# Enjoyment Budget
+**Enjoyment Budget**
 
 A reasonable amount that can be allocated for personal enjoyment and lifestyle expenses while maintaining financial discipline.
 The application alos provides simple instructions to help users understand how to manage thes allocations.
 
 
-**HOLIDAY GOAL PLAN**
+# HOLIDAY GOAL PLAN
 
 Users can choose a Holiday Goal Plan When sving for a specific holiday or personal goal is their priority.
 
 The user can enter:
 
-# Holiday target amount
-# Target holiday date
+**Holiday target amount**
+**Target holiday date**
 
 Based on these details, the application calculates:
 Available months until the target date
@@ -54,7 +55,7 @@ The appplication also provides instructions to help users stay on track toward t
 
 The basic workflow is:
 
-# Income-->Expenses-->EMIs-->Remaining Cash-->Select Financial Priority-->Personalized Plan #
+# Income-->Expenses-->EMIs-->Remaining Cash-->Select Financial Priority-->Personalized Plan 
 
 Step 1: Enter Financial Information
 
