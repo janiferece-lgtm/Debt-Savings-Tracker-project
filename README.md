@@ -1,7 +1,7 @@
 # Debt-Savings-Tracker-project
 Uptor-September-Project
 
-The Debt & Savings Tracker is a personal fiance management web application designed 
+The Debt & Savings Tracker is a personal finance management web application designed 
 to help users understand and manage their monthly cash flow effectively.
 
 The application allows users to manually enter their monthly income, expenses, 
@@ -25,17 +25,17 @@ An amount that can be allocated toward additional debt repayment to help reduce 
 
 **Emergency Savings**
 
-A recommended amout to keep aside for unexpected expenses and financial emergencies.
+A recommended amount to keep aside for unexpected expenses and financial emergencies.
 
 **Enjoyment Budget**
 
 A reasonable amount that can be allocated for personal enjoyment and lifestyle expenses while maintaining financial discipline.
-The application alos provides simple instructions to help users understand how to manage thes allocations.
+The application also provides simple instructions to help users understand how to manage these allocations.
 
 
 # HOLIDAY GOAL PLAN
 
-Users can choose a Holiday Goal Plan When sving for a specific holiday or personal goal is their priority.
+Users can choose a Holiday Goal Plan When saving for a specific holiday or personal goal is their priority.
 
 The user can enter:
 
@@ -49,7 +49,7 @@ Remaining cash after regular expenses and EMIs
 Suggested allocation toward the holiday goal
 Other financial allocations
 
-The appplication also provides instructions to help users stay on track toward their holiday savings target.
+The application also provides instructions to help users stay on track toward their holiday savings target.
 
 **How the Application Works**
 
