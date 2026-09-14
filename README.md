@@ -16,7 +16,7 @@ debt-management habits.
 
 **DEBT-FIRST PLAN**
 
- Users can choose a Debt-First Pland when their priority is to reduce outstanding debt.
+ Users can choose a Debt-First Plan when their priority is to reduce outstanding debt.
  The application provides a suggested allocation for the available remaining cash, including:
  
 # Extra Debt Payment
