@@ -15,19 +15,11 @@ income = pd.read_csv(DATA_DIR / "income.csv")
 expenses = pd.read_csv(DATA_DIR / "expenses.csv")
 debts = pd.read_csv(DATA_DIR / "debts.csv")
 
-
-
-#income = pd.read_csv("data/income.csv")
-#expenses = pd.read_csv("data/expenses.csv")
-#debts = pd.read_csv("data/debts.csv")
-
 total_income = income["amount_inr"].sum()
 total_expenses = expenses["amount_inr"].sum()
 total_emi = debts["min_monthly_payment_inr"].sum()
 
 remaining_cash = total_income - total_expenses - total_emi
-
-
 
 col1, col2, col3, col4 = st.columns(4)
 
