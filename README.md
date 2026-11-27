@@ -1,5 +1,4 @@
 # Debt-Savings-Tracker-project
-Uptor-September-Project
 
 The Debt & Savings Tracker is a personal finance management web application designed 
 to help users understand and manage their monthly cash flow effectively.
